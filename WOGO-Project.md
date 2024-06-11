@@ -47,5 +47,17 @@ De doelstellingen voor de opdrachtgever zijn het herontwerpen en optimaliseren v
 
 # Bouwen
 
+## Techk-Stack
+
+### Inleiding.   
+Voor het onderzoek van de een mogelijke tech-stack heb onderstaande mogelijk keuze gevonden op https://jamstack.org/. Bij het onderzoek heb ik de belanghebbende(stakeholders) goed in acht genomen. Bij het werken met de tech-stack komen immers meerdere partijen samen. Jouw organisatie die als ontwikkelaar van een systeem ingehuurd wordt, de gebruiker die uiteindelijk met het systeem moet gaan werken én (medewerkers van) de opdrachtgever die het systeem gaat beheren.
+Daarom is het verstandig bij het onderzoeken van een mogelijke tech-stack verschillende invalshoeken te gebruiken.
+In jouw onderzoek ga je van de drie eerder genoemde invalshoeken uit bij het onderzoeken van de gebruikservaring:  
+User eXperience (UX)
+Developer eXperience (DX)
+Content management eXperience (CX) 
+
+
+
 # Integreren 
 
