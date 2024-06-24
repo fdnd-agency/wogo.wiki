@@ -53,11 +53,47 @@ De doelstellingen voor de opdrachtgever zijn het herontwerpen en optimaliseren v
 Voor het onderzoek van de een mogelijke tech-stack heb onderstaande mogelijk keuze gevonden op https://jamstack.org/. Bij het onderzoek heb ik de belanghebbende(stakeholders) goed in acht genomen. Bij het werken met de tech-stack komen immers meerdere partijen samen. Jouw organisatie die als ontwikkelaar van een systeem ingehuurd wordt, de gebruiker die uiteindelijk met het systeem moet gaan werken én (medewerkers van) de opdrachtgever die het systeem gaat beheren.
 Daarom is het verstandig bij het onderzoeken van een mogelijke tech-stack verschillende invalshoeken te gebruiken.
 In jouw onderzoek ga je van de drie eerder genoemde invalshoeken uit bij het onderzoeken van de gebruikservaring:  
-User eXperience (UX)
-Developer eXperience (DX)
-Content management eXperience (CX) 
+* User eXperience (UX)
+* Developer eXperience (DX)
+* Content management eXperience (CX) 
+
+# Contentful
+
+Hieronder vind je alle informatie die je nodig hebt om aan de slag te gaan met het project in contentful. Zodra je aan de de slag gaat kun je Joost of Justus vragen voor mij contactgegevens, zodat ik je kan uitnodigen voor het project. 
+
+## Toegang tot Contentful
+
+Uitnodiging:
+
+Na je email te hebben verstuurd aan mij zal ik je een uitnodiging sturen en je ontvangt dan een uitnodiging van Contentful voor toegang.  
+
+## Inloggen:
+
+Ga naar Contentful Login en log in met je gegevens.
+
+API Keys:
+Je hebt de API-sleutels nodig om toegang te krijgen tot de Contentful content via de API.
+De nieuwe API key is al voor je aangemaakt. 
+
+Tokens:
+
+Deze tokens geven je de nodige toegang om content op te halen en te beheren.
+Documentatie en Configuraties.
+
+De tokens die je nodig hebt zijn als volgt:
+* Content Delivery API Token: [Token]
+* Content Management API Token: [Token]
+
+Stappen om uit te nodigen:
+Ik zal je uitnodigen via je opgegeven e-mailadres. Zorg ervoor dat je de uitnodiging accepteert om toegang te krijgen tot onze Contentful ruimte.
+
+❕ Maak een .env bestand aan en kopieer het onderstaande vanuit de .env example naar de folder jouw aangemaakte .env bestand. 
+
+```
+CONTENTFUL_SPACE_ID =''
+CONTENTFUL_ACCESS_TOKEN =''
+CONTENTFUL_MANAGEMENT_TOKEN =''
+```
 
 
-
-# Integreren 
 
