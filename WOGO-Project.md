@@ -71,25 +71,32 @@ Uitnodiging:
 
 Na je email te hebben verstuurd aan mij zal ik je een uitnodiging sturen en je ontvangt dan een uitnodiging van Contentful voor toegang.  
 
-## Inloggen:
+## API KEYs
 
-Ga naar Contentful Login en log in met je gegevens.
+#### Waar kan ik de API-sleutels vinden?
 
-API Keys:
-Je hebt de API-sleutels nodig om toegang te krijgen tot de Contentful content via de API.
-De nieuwe API key is al voor je aangemaakt. 
+1. Inloggen op Contentful
+Ga naar [Contentful](https://www.contentful.com/) en log in met je accountgegevens.
 
-Tokens:
+2. Selecteer je Space
+Kies na het inloggen de gewenste space waarvoor je de API-sleutels nodig hebt.
 
-Deze tokens geven je de nodige toegang om content op te halen en te beheren.
-Documentatie en Configuraties.
+3. Toegang tot de API-instellingen
+Klik op het tandwielpictogram (⚙️) in de linkerbenedenhoek van de navigatiebalk om naar de instellingen te gaan.
+Selecteer "API keys" of "API-sleutels" uit het menu.
+Bekijk en Genereer API-sleutels
+In de API-instellingen zie je een lijst met bestaande API-sleutels. Hier kun je ook nieuwe sleutels aanmaken door op "Generate API key" of "Genereer API-sleutel" te klikken. Klik op de gewenste sleutel om de details te bekijken en kopieer deze naar je klembord.
 
-De tokens die je nodig hebt zijn als volgt:
-* Content Delivery API Token: [Token]
-* Content Management API Token: [Token]
+**API-sleutels en Tokens**
+Content Delivery API Token
+Deze token gebruik je om content op te halen via de Contentful API.
 
-Stappen om uit te nodigen:
-Ik zal je uitnodigen via je opgegeven e-mailadres. Zorg ervoor dat je de uitnodiging accepteert om toegang te krijgen tot onze Contentful ruimte.
+**Content Management API Token**
+Deze token geeft je toegang om content te beheren.
+
+**Stappen om toegang te krijgen**
+Je wordt uitgenodigd via je opgegeven e-mailadres. Accepteer de uitnodiging om toegang te krijgen tot de Contentful-ruimte.
+Maak een .env-bestand aan in je project en kopieer de onderstaande variabelen vanuit het voorbeeld .env-bestand:
 
 ❕ Maak een .env bestand aan en kopieer het onderstaande vanuit de .env example naar de folder jouw aangemaakte .env bestand. 
 
