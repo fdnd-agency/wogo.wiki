@@ -73,6 +73,8 @@ Na je email te hebben verstuurd aan mij zal ik je een uitnodiging sturen en je o
 
 ## API KEYs
 
+<img width="200" alt="Screenshot 2024-07-15 at 10 29 19" src="https://github.com/user-attachments/assets/200558e0-db1e-44b8-ab85-d5a91a8e8839">
+
 #### Waar kan ik de API-sleutels vinden?
 
 1. Inloggen op Contentful
