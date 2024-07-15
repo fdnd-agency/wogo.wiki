@@ -44,6 +44,10 @@ De doelstellingen voor de opdrachtgever zijn het herontwerpen en optimaliseren v
 
 # Ontwerpen 
 
+Ontwerpen staan in Figma: 
+
+Het Figma account is geregistreerd onder de naam van Maroussia(owner WOGO). Zij heeft de mogelijkheid om nieuwe studenten uit te nodigen en toegang te geven tot het project.  Neem contact op met Maroussia om toegang te verkrijgen tot het Figma account. 
+
 
 # Bouwen
 
